@@ -27,5 +27,5 @@
 
 [bilal@arch ~]$ languages-libraries
      • Nix • JavaScript • CSS3 • HTML5 • Python • C++ • TensorFlow • NumPy • Testing-Library •
-     • C# • Gcc • Gdb • Gpp • Unity • Dart • Rust •
+     • C# • Gcc • Gdb • Gpp • Unity • Dart •
 ```
